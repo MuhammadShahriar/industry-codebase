@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "StoreHouseAI.API\\StoreHouseAI.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "StoreHouseAI.Web\\StoreHouseAI.Web.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

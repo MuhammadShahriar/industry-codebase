@@ -1,0 +1,6 @@
+@StoreHouseAI.API_HostAddress = http://localhost:5227
+
+GET {{StoreHouseAI.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

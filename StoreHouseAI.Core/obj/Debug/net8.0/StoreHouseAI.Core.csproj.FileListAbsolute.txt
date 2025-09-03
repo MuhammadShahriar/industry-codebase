@@ -1,0 +1,12 @@
+C:\Users\Admin\source\repos\StoreHouseAI\StoreHouseAI.Core\bin\Debug\net8.0\StoreHouseAI.Core.deps.json
+C:\Users\Admin\source\repos\StoreHouseAI\StoreHouseAI.Core\bin\Debug\net8.0\StoreHouseAI.Core.dll
+C:\Users\Admin\source\repos\StoreHouseAI\StoreHouseAI.Core\bin\Debug\net8.0\StoreHouseAI.Core.pdb
+C:\Users\Admin\source\repos\StoreHouseAI\StoreHouseAI.Core\obj\Debug\net8.0\StoreHouseAI.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\StoreHouseAI\StoreHouseAI.Core\obj\Debug\net8.0\StoreHouseAI.Core.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\StoreHouseAI\StoreHouseAI.Core\obj\Debug\net8.0\StoreHouseAI.Core.AssemblyInfo.cs
+C:\Users\Admin\source\repos\StoreHouseAI\StoreHouseAI.Core\obj\Debug\net8.0\StoreHouseAI.Core.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\StoreHouseAI\StoreHouseAI.Core\obj\Debug\net8.0\StoreHouseAI.Core.sourcelink.json
+C:\Users\Admin\source\repos\StoreHouseAI\StoreHouseAI.Core\obj\Debug\net8.0\StoreHouseAI.Core.dll
+C:\Users\Admin\source\repos\StoreHouseAI\StoreHouseAI.Core\obj\Debug\net8.0\refint\StoreHouseAI.Core.dll
+C:\Users\Admin\source\repos\StoreHouseAI\StoreHouseAI.Core\obj\Debug\net8.0\StoreHouseAI.Core.pdb
+C:\Users\Admin\source\repos\StoreHouseAI\StoreHouseAI.Core\obj\Debug\net8.0\ref\StoreHouseAI.Core.dll

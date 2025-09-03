@@ -1,0 +1,223 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\StoreHouseAI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E7536FF1-6C89-4A8B-AADF-06B5C4973484}|StoreHouseAI.Web\\StoreHouseAI.Web.csproj|c:\\users\\admin\\source\\repos\\storehouseai\\storehouseai.web\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E7536FF1-6C89-4A8B-AADF-06B5C4973484}|StoreHouseAI.Web\\StoreHouseAI.Web.csproj|solutionrelative:storehouseai.web\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7536FF1-6C89-4A8B-AADF-06B5C4973484}|StoreHouseAI.Web\\StoreHouseAI.Web.csproj|c:\\users\\admin\\source\\repos\\storehouseai\\storehouseai.web\\models\\datatableviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7536FF1-6C89-4A8B-AADF-06B5C4973484}|StoreHouseAI.Web\\StoreHouseAI.Web.csproj|solutionrelative:storehouseai.web\\models\\datatableviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7536FF1-6C89-4A8B-AADF-06B5C4973484}|StoreHouseAI.Web\\StoreHouseAI.Web.csproj|c:\\users\\admin\\source\\repos\\storehouseai\\storehouseai.web\\views\\shared\\_datatable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E7536FF1-6C89-4A8B-AADF-06B5C4973484}|StoreHouseAI.Web\\StoreHouseAI.Web.csproj|solutionrelative:storehouseai.web\\views\\shared\\_datatable.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7536FF1-6C89-4A8B-AADF-06B5C4973484}|StoreHouseAI.Web\\StoreHouseAI.Web.csproj|c:\\users\\admin\\source\\repos\\storehouseai\\storehouseai.web\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E7536FF1-6C89-4A8B-AADF-06B5C4973484}|StoreHouseAI.Web\\StoreHouseAI.Web.csproj|solutionrelative:storehouseai.web\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7536FF1-6C89-4A8B-AADF-06B5C4973484}|StoreHouseAI.Web\\StoreHouseAI.Web.csproj|c:\\users\\admin\\source\\repos\\storehouseai\\storehouseai.web\\wwwroot\\js\\product.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E7536FF1-6C89-4A8B-AADF-06B5C4973484}|StoreHouseAI.Web\\StoreHouseAI.Web.csproj|solutionrelative:storehouseai.web\\wwwroot\\js\\product.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7536FF1-6C89-4A8B-AADF-06B5C4973484}|StoreHouseAI.Web\\StoreHouseAI.Web.csproj|c:\\users\\admin\\source\\repos\\storehouseai\\storehouseai.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E7536FF1-6C89-4A8B-AADF-06B5C4973484}|StoreHouseAI.Web\\StoreHouseAI.Web.csproj|solutionrelative:storehouseai.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7536FF1-6C89-4A8B-AADF-06B5C4973484}|StoreHouseAI.Web\\StoreHouseAI.Web.csproj|c:\\users\\admin\\source\\repos\\storehouseai\\storehouseai.web\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E7536FF1-6C89-4A8B-AADF-06B5C4973484}|StoreHouseAI.Web\\StoreHouseAI.Web.csproj|solutionrelative:storehouseai.web\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7536FF1-6C89-4A8B-AADF-06B5C4973484}|StoreHouseAI.Web\\StoreHouseAI.Web.csproj|c:\\users\\admin\\source\\repos\\storehouseai\\storehouseai.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{E7536FF1-6C89-4A8B-AADF-06B5C4973484}|StoreHouseAI.Web\\StoreHouseAI.Web.csproj|solutionrelative:storehouseai.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7536FF1-6C89-4A8B-AADF-06B5C4973484}|StoreHouseAI.Web\\StoreHouseAI.Web.csproj|c:\\users\\admin\\source\\repos\\storehouseai\\storehouseai.web\\wwwroot\\js\\utility.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{E7536FF1-6C89-4A8B-AADF-06B5C4973484}|StoreHouseAI.Web\\StoreHouseAI.Web.csproj|solutionrelative:storehouseai.web\\wwwroot\\js\\utility.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E7536FF1-6C89-4A8B-AADF-06B5C4973484}|StoreHouseAI.Web\\StoreHouseAI.Web.csproj|c:\\users\\admin\\source\\repos\\storehouseai\\storehouseai.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E7536FF1-6C89-4A8B-AADF-06B5C4973484}|StoreHouseAI.Web\\StoreHouseAI.Web.csproj|solutionrelative:storehouseai.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 16,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StoreHouseAI\\StoreHouseAI.Web\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "StoreHouseAI.Web\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StoreHouseAI\\StoreHouseAI.Web\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "StoreHouseAI.Web\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAAAF4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T21:43:47.366Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "product.js",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StoreHouseAI\\StoreHouseAI.Web\\wwwroot\\js\\product.js",
+              "RelativeDocumentMoniker": "StoreHouseAI.Web\\wwwroot\\js\\product.js",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StoreHouseAI\\StoreHouseAI.Web\\wwwroot\\js\\product.js",
+              "RelativeToolTip": "StoreHouseAI.Web\\wwwroot\\js\\product.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-31T21:52:05.573Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StoreHouseAI\\StoreHouseAI.Web\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "StoreHouseAI.Web\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StoreHouseAI\\StoreHouseAI.Web\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "StoreHouseAI.Web\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAuwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-01T15:39:18.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StoreHouseAI\\StoreHouseAI.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "StoreHouseAI.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StoreHouseAI\\StoreHouseAI.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "StoreHouseAI.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAuwLMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-01T15:37:02.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "utility.js",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StoreHouseAI\\StoreHouseAI.Web\\wwwroot\\js\\utility.js",
+              "RelativeDocumentMoniker": "StoreHouseAI.Web\\wwwroot\\js\\utility.js",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StoreHouseAI\\StoreHouseAI.Web\\wwwroot\\js\\utility.js",
+              "RelativeToolTip": "StoreHouseAI.Web\\wwwroot\\js\\utility.js",
+              "ViewState": "AgIAAC4BAAAAAAAAAAAAADQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-01T14:36:08.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StoreHouseAI\\StoreHouseAI.Web\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "StoreHouseAI.Web\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StoreHouseAI\\StoreHouseAI.Web\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "StoreHouseAI.Web\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAACCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-08-31T22:07:59.704Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StoreHouseAI\\StoreHouseAI.Web\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "StoreHouseAI.Web\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StoreHouseAI\\StoreHouseAI.Web\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "StoreHouseAI.Web\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAFgAAAAAAAAAAIAzwGsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-31T22:05:16.184Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_DataTable.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StoreHouseAI\\StoreHouseAI.Web\\Views\\Shared\\_DataTable.cshtml",
+              "RelativeDocumentMoniker": "StoreHouseAI.Web\\Views\\Shared\\_DataTable.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StoreHouseAI\\StoreHouseAI.Web\\Views\\Shared\\_DataTable.cshtml",
+              "RelativeToolTip": "StoreHouseAI.Web\\Views\\Shared\\_DataTable.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T21:49:07.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DataTableViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StoreHouseAI\\StoreHouseAI.Web\\Models\\DataTableViewModel.cs",
+              "RelativeDocumentMoniker": "StoreHouseAI.Web\\Models\\DataTableViewModel.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StoreHouseAI\\StoreHouseAI.Web\\Models\\DataTableViewModel.cs",
+              "RelativeToolTip": "StoreHouseAI.Web\\Models\\DataTableViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-31T21:46:34.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\StoreHouseAI\\StoreHouseAI.Web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "StoreHouseAI.Web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\StoreHouseAI\\StoreHouseAI.Web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "StoreHouseAI.Web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-31T21:43:46.015Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
